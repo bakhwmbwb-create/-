@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+h1{
+    text-align: center;
+    color: blue;
+    font-size: 40px;
+}
+p{
+    font-size: 25px;
+}
+label{
+    color: darkblue;
+    font-size: 16px;
+}
+input{
+    border-radius: 8px;
+    width: 50%;
+    display: block;
+    padding: 14px;
+    font-weight:bold;
+    font-size: 14px;
+    color: black;
+    margin-bottom: 16px;
+}
+button{
+    padding:12px 20px;
+    border-radius: 8px;
+    background-color: blue;
+    color:white;
+    cursor: pointer;
+    transition: 0.3;
+    border: none;
+}
+input:focus{
+    outline: none;
+    border-color: blue;
+    background-color: white;
+}
+button:hover{
+    background-color: black;
+}
+p{
+    color: blue;
+}
